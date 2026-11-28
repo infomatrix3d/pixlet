@@ -12,7 +12,7 @@ nflstandings
 ncaawscores
 cflscores
 formula1
-
+nextufc
 
 weather
 analogclock
