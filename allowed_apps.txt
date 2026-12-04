@@ -1,9 +1,9 @@
 skynews
-espnnews
 newsmix
 wsjnews
 financialtimes
 abcnews
+foxnews
 
 nhlstandings
 nbastandings
