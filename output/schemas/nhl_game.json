@@ -1,0 +1,17 @@
+{
+  "name": "nhl_game",
+  "configSchema": {
+    "team": {
+      "type": "string",
+      "label": "Team",
+      "description": "The team to follow.",
+      "default": "team_options[0].value"
+    },
+    "gameday_only": {
+      "type": "boolean",
+      "label": "Show only on game day",
+      "description": "Hide app from rotation when the selected team has no game today.",
+      "default": false
+    }
+  }
+}
