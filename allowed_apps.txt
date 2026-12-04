@@ -16,6 +16,8 @@ nextufc
 nbaplaybyplay
 nflplaybyplay
 f1results
+mlbdivstandings
+nfldivstandings
 
 weather
 prayer_times
