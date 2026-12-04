@@ -18,29 +18,6 @@
       }
     },
     {
-      "name": "espnnews",
-      "configSchema": {
-        "sport": {
-          "type": "string",
-          "label": "Sport",
-          "description": "The headlines of the sport to be displayed.",
-          "default": "All"
-        },
-        "speed": {
-          "type": "string",
-          "label": "Scroll Speed",
-          "description": "Change the speed that text scrolls.",
-          "default": "scroll_speed[-1].value"
-        },
-        "scroll_vertical": {
-          "type": "boolean",
-          "label": "Scroll Vertically?",
-          "description": "Should text scroll vertically?",
-          "default": false
-        }
-      }
-    },
-    {
       "name": "newsmix",
       "configSchema": {
         "feed1": {
@@ -126,6 +103,23 @@
           "label": "News Feed",
           "description": "Select your news feed",
           "default": "NewsOptions[0].value"
+        }
+      }
+    },
+    {
+      "name": "foxnews",
+      "configSchema": {
+        "news_edition": {
+          "type": "string",
+          "label": "News Section",
+          "description": "Select which section to display",
+          "default": "latest"
+        },
+        "articlecount": {
+          "type": "string",
+          "label": "Article Count",
+          "description": "Select number of articles to display",
+          "default": "3"
         }
       }
     },
