@@ -19,6 +19,7 @@ f1results
 mlbdivstandings
 nfldivstandings
 nhl_game
+mlb_game
 
 weather
 prayer_times
