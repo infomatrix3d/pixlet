@@ -113,6 +113,12 @@
   ],
   "nflstandings": [
     {
+      "name": "default",
+      "file": "output/webp/nflstandings/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
       "name": "default_2x",
       "file": "output/webp/nflstandings/default_2x.webp",
       "config": {},
@@ -229,6 +235,34 @@
     {
       "name": "default_2x",
       "file": "output/webp/f1results/default_2x.webp",
+      "config": {},
+      "is_2x": true
+    }
+  ],
+  "mlbdivstandings": [
+    {
+      "name": "default",
+      "file": "output/webp/mlbdivstandings/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
+      "name": "default_2x",
+      "file": "output/webp/mlbdivstandings/default_2x.webp",
+      "config": {},
+      "is_2x": true
+    }
+  ],
+  "nfldivstandings": [
+    {
+      "name": "default",
+      "file": "output/webp/nfldivstandings/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
+      "name": "default_2x",
+      "file": "output/webp/nfldivstandings/default_2x.webp",
       "config": {},
       "is_2x": true
     }

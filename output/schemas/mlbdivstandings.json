@@ -1,0 +1,11 @@
+{
+  "name": "mlbdivstandings",
+  "configSchema": {
+    "division": {
+      "type": "string",
+      "label": "Division",
+      "description": "Which division to display standings for.",
+      "default": "str(NL_CENTRAL"
+    }
+  }
+}

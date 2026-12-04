@@ -1,0 +1,11 @@
+{
+  "name": "nfldivstandings",
+  "configSchema": {
+    "division": {
+      "type": "string",
+      "label": "Division",
+      "description": "The division to display standings for.",
+      "default": "10"
+    }
+  }
+}

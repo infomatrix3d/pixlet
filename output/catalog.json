@@ -433,6 +433,28 @@
       }
     },
     {
+      "name": "mlbdivstandings",
+      "configSchema": {
+        "division": {
+          "type": "string",
+          "label": "Division",
+          "description": "Which division to display standings for.",
+          "default": "str(NL_CENTRAL"
+        }
+      }
+    },
+    {
+      "name": "nfldivstandings",
+      "configSchema": {
+        "division": {
+          "type": "string",
+          "label": "Division",
+          "description": "The division to display standings for.",
+          "default": "10"
+        }
+      }
+    },
+    {
       "name": "weather",
       "configSchema": {
         "location": {
