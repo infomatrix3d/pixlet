@@ -18,6 +18,7 @@ nflplaybyplay
 f1results
 mlbdivstandings
 nfldivstandings
+nhl_game
 
 weather
 prayer_times
