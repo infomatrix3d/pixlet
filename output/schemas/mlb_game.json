@@ -1,0 +1,23 @@
+{
+  "name": "mlb_game",
+  "configSchema": {
+    "team": {
+      "type": "string",
+      "label": "Team Focus",
+      "description": "Only show scores for selected team.",
+      "default": "teamOptions[0].value"
+    },
+    "gameday_only": {
+      "type": "boolean",
+      "label": "Show only on game day",
+      "description": "Hide app from rotation when no game is scheduled for selected team/date.",
+      "default": false
+    },
+    "include_exhibition_opponents": {
+      "type": "boolean",
+      "label": "Include non-MLB opponents",
+      "description": "Show exhibitions against international, national, or other non-MLB teams.",
+      "default": false
+    }
+  }
+}
