@@ -13,16 +13,16 @@ ncaawscores
 cflscores
 formula1
 nextufc
+nbaplaybyplay
+nflplaybyplay
+f1results
 
 weather
-analogclock
 prayer_times
-weathersnapshot
 daynightmap
 daystoxmas
 
 todayinhistory
-bitcointicker
 bloombergnews
 
 
