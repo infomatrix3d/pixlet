@@ -113,12 +113,6 @@
   ],
   "nflstandings": [
     {
-      "name": "default",
-      "file": "output/webp/nflstandings/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
       "name": "default_2x",
       "file": "output/webp/nflstandings/default_2x.webp",
       "config": {},
@@ -197,6 +191,48 @@
       "is_2x": true
     }
   ],
+  "nbaplaybyplay": [
+    {
+      "name": "default",
+      "file": "output/webp/nbaplaybyplay/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
+      "name": "default_2x",
+      "file": "output/webp/nbaplaybyplay/default_2x.webp",
+      "config": {},
+      "is_2x": true
+    }
+  ],
+  "nflplaybyplay": [
+    {
+      "name": "default",
+      "file": "output/webp/nflplaybyplay/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
+      "name": "default_2x",
+      "file": "output/webp/nflplaybyplay/default_2x.webp",
+      "config": {},
+      "is_2x": true
+    }
+  ],
+  "f1results": [
+    {
+      "name": "default",
+      "file": "output/webp/f1results/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
+      "name": "default_2x",
+      "file": "output/webp/f1results/default_2x.webp",
+      "config": {},
+      "is_2x": true
+    }
+  ],
   "weather": [
     {
       "name": "default",
@@ -229,36 +265,6 @@
         "units": "metric",
         "showthreeday": false,
         "api_v2": "$WEATHER_API_KEY"
-      },
-      "is_2x": true
-    }
-  ],
-  "analogclock": [
-    {
-      "name": "default",
-      "file": "output/webp/analogclock/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/analogclock/default_2x.webp",
-      "config": {},
-      "is_2x": true
-    },
-    {
-      "name": "est",
-      "file": "output/webp/analogclock/est.webp",
-      "config": {
-        "location": "{\"lat\":\"43.6532\",\"lng\":\"-79.3832\",\"locality\":\"Toronto\",\"timezone\":\"America/Toronto\"}"
-      },
-      "is_2x": false
-    },
-    {
-      "name": "est_2x",
-      "file": "output/webp/analogclock/est_2x.webp",
-      "config": {
-        "location": "{\"lat\":\"43.6532\",\"lng\":\"-79.3832\",\"locality\":\"Toronto\",\"timezone\":\"America/Toronto\"}"
       },
       "is_2x": true
     }
@@ -309,20 +315,6 @@
       "is_2x": false
     }
   ],
-  "weathersnapshot": [
-    {
-      "name": "default",
-      "file": "output/webp/weathersnapshot/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/weathersnapshot/default_2x.webp",
-      "config": {},
-      "is_2x": true
-    }
-  ],
   "daynightmap": [
     {
       "name": "default",
@@ -361,20 +353,6 @@
     {
       "name": "default_2x",
       "file": "output/webp/todayinhistory/default_2x.webp",
-      "config": {},
-      "is_2x": true
-    }
-  ],
-  "bitcointicker": [
-    {
-      "name": "default",
-      "file": "output/webp/bitcointicker/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/bitcointicker/default_2x.webp",
       "config": {},
       "is_2x": true
     }

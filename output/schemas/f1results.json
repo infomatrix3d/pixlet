@@ -1,0 +1,19 @@
+{
+  "name": "f1results",
+  "configSchema": {
+    "speed": {
+      "type": "string",
+      "label": "Rotation Speed",
+      "description": "How many seconds each page is displayed",
+      "default": "RotationOptions[1].value"
+    },
+    "ShowGapToggle": {
+      "type": "boolean",
+      "label": "Time gap"
+    },
+    "ShowGridToggle": {
+      "type": "boolean",
+      "label": "Show position change"
+    }
+  }
+}

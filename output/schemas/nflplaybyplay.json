@@ -1,0 +1,17 @@
+{
+  "name": "nflplaybyplay",
+  "configSchema": {
+    "team": {
+      "type": "string",
+      "label": "Team",
+      "description": "The team to follow.",
+      "default": "PHI"
+    },
+    "gameday_only": {
+      "type": "boolean",
+      "label": "Game day only",
+      "description": "Hide the app entirely on days your team doesn't play.",
+      "default": false
+    }
+  }
+}

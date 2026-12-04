@@ -380,6 +380,59 @@
       }
     },
     {
+      "name": "nbaplaybyplay",
+      "configSchema": {
+        "team": {
+          "type": "string",
+          "label": "Team",
+          "description": "The team to follow.",
+          "default": "NY"
+        },
+        "gameday_only": {
+          "type": "boolean",
+          "label": "Game day only",
+          "description": "Hide the app entirely on days your team doesn't play.",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "nflplaybyplay",
+      "configSchema": {
+        "team": {
+          "type": "string",
+          "label": "Team",
+          "description": "The team to follow.",
+          "default": "PHI"
+        },
+        "gameday_only": {
+          "type": "boolean",
+          "label": "Game day only",
+          "description": "Hide the app entirely on days your team doesn't play.",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "f1results",
+      "configSchema": {
+        "speed": {
+          "type": "string",
+          "label": "Rotation Speed",
+          "description": "How many seconds each page is displayed",
+          "default": "RotationOptions[1].value"
+        },
+        "ShowGapToggle": {
+          "type": "boolean",
+          "label": "Time gap"
+        },
+        "ShowGridToggle": {
+          "type": "boolean",
+          "label": "Show position change"
+        }
+      }
+    },
+    {
       "name": "weather",
       "configSchema": {
         "location": {
@@ -437,16 +490,6 @@
       }
     },
     {
-      "name": "analogclock",
-      "configSchema": {
-        "location": {
-          "type": "string",
-          "label": "Location",
-          "description": "Location for which to display time"
-        }
-      }
-    },
-    {
       "name": "prayer_times",
       "configSchema": {
         "location": {
@@ -459,26 +502,6 @@
           "label": "Prayer Calculation Method",
           "description": "A prayer times calculation method. Methods identify various schools of thought about how to compute the timings. If not specified, it defaults to Umm Al-Qura University, Makkah",
           "default": "4"
-        }
-      }
-    },
-    {
-      "name": "weathersnapshot",
-      "configSchema": {
-        "api_key": {
-          "type": "string",
-          "label": "API Key"
-        },
-        "location": {
-          "type": "string",
-          "label": "Location",
-          "description": "Location for which to display the weather"
-        },
-        "temperature_display": {
-          "type": "string",
-          "label": "Temperature Display",
-          "description": "The temperature units to display",
-          "default": "temperature_display_options[0].value"
         }
       }
     },
@@ -540,29 +563,6 @@
           "type": "boolean",
           "label": "Show Events",
           "description": "Pick from events when deciding what to show",
-          "default": true
-        }
-      }
-    },
-    {
-      "name": "bitcointicker",
-      "configSchema": {
-        "currency": {
-          "type": "string",
-          "label": "Currency",
-          "description": "Show price in this currency.",
-          "default": "currency_options[0].value"
-        },
-        "period": {
-          "type": "string",
-          "label": "Period",
-          "description": "Show chart in this period.",
-          "default": "period_options[0].value"
-        },
-        "show_currency_abbriviation": {
-          "type": "boolean",
-          "label": "Show currency abbriviation?",
-          "description": "Enable this option to show the currency abbriviation.",
           "default": true
         }
       }
