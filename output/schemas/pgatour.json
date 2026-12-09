@@ -1,0 +1,23 @@
+{
+  "name": "pgatour",
+  "configSchema": {
+    "speed": {
+      "type": "string",
+      "label": "Rotation Speed",
+      "description": "How many seconds each page is displayed",
+      "default": "RotationOptions[1].value"
+    },
+    "ColorGradient": {
+      "type": "string",
+      "label": "Show in progress round as ...",
+      "description": "How to show in progress rounds",
+      "default": "ColorGradientOptions[1].value"
+    },
+    "OppFieldToggle": {
+      "type": "boolean",
+      "label": "Show Opposite Field event",
+      "description": "Show the opposite event",
+      "default": false
+    }
+  }
+}
