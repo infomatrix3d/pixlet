@@ -5,6 +5,7 @@ financialtimes
 abcnews
 foxnews
 
+nrlscores
 aflscores
 nhlstandings
 nbastandings
