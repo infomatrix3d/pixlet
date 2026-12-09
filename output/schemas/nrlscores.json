@@ -1,0 +1,32 @@
+{
+  "name": "nrlscores",
+  "configSchema": {
+    "speed": {
+      "type": "string",
+      "label": "Rotation Speed",
+      "description": "How many seconds each score is displayed",
+      "default": "RotationOptions[1].value"
+    },
+    "View": {
+      "type": "string",
+      "label": "Matches to show",
+      "description": "What to display",
+      "default": "ViewingOptions[0].value"
+    },
+    "Upcoming": {
+      "type": "string",
+      "label": "Upcoming",
+      "description": "What to display",
+      "default": "UpcomingOptions[0].value"
+    },
+    "generated": {
+      "type": "string"
+    },
+    "TeamList": {
+      "type": "string",
+      "label": "Teams",
+      "description": "Choose your team",
+      "default": "TeamOptions[0].value"
+    }
+  }
+}

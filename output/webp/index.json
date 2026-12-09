@@ -83,6 +83,34 @@
       "is_2x": true
     }
   ],
+  "nrlscores": [
+    {
+      "name": "default",
+      "file": "output/webp/nrlscores/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
+      "name": "default_2x",
+      "file": "output/webp/nrlscores/default_2x.webp",
+      "config": {},
+      "is_2x": true
+    }
+  ],
+  "aflscores": [
+    {
+      "name": "default",
+      "file": "output/webp/aflscores/default.webp",
+      "config": {},
+      "is_2x": false
+    },
+    {
+      "name": "default_2x",
+      "file": "output/webp/aflscores/default_2x.webp",
+      "config": {},
+      "is_2x": true
+    }
+  ],
   "nhlstandings": [
     {
       "name": "default",
@@ -225,20 +253,7 @@
       "is_2x": true
     }
   ],
-  "f1results": [
-    {
-      "name": "default",
-      "file": "output/webp/f1results/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/f1results/default_2x.webp",
-      "config": {},
-      "is_2x": true
-    }
-  ],
+  "f1results": [],
   "mlbdivstandings": [
     {
       "name": "default",
