@@ -1,0 +1,29 @@
+{
+  "name": "atptennis",
+  "configSchema": {
+    "TournamentList": {
+      "type": "string",
+      "label": "Tournament",
+      "description": "Choose the tournament",
+      "default": "TournamentOptions[0].value"
+    },
+    "CompletedOn": {
+      "type": "boolean",
+      "label": "Completed Matches",
+      "description": "Also show matches completed in past 24 hours",
+      "default": true
+    },
+    "ScheduledOn": {
+      "type": "boolean",
+      "label": "Scheduled Matches",
+      "description": "Also show matches scheduled for next 12 hours",
+      "default": false
+    },
+    "speed": {
+      "type": "string",
+      "label": "Rotation Speed",
+      "description": "How many seconds each page is displayed",
+      "default": "RotationOptions[1].value"
+    }
+  }
+}

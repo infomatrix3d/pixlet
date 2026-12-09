@@ -124,6 +124,57 @@
       }
     },
     {
+      "name": "atptennis",
+      "configSchema": {
+        "TournamentList": {
+          "type": "string",
+          "label": "Tournament",
+          "description": "Choose the tournament",
+          "default": "TournamentOptions[0].value"
+        },
+        "CompletedOn": {
+          "type": "boolean",
+          "label": "Completed Matches",
+          "description": "Also show matches completed in past 24 hours",
+          "default": true
+        },
+        "ScheduledOn": {
+          "type": "boolean",
+          "label": "Scheduled Matches",
+          "description": "Also show matches scheduled for next 12 hours",
+          "default": false
+        },
+        "speed": {
+          "type": "string",
+          "label": "Rotation Speed",
+          "description": "How many seconds each page is displayed",
+          "default": "RotationOptions[1].value"
+        }
+      }
+    },
+    {
+      "name": "livetennis",
+      "configSchema": {
+        "api_key": {
+          "type": "string",
+          "label": "API Key",
+          "description": "Live Tennis API key. The free tier needs no card and covers live matches on every tour: get one at https://livetennisapi.com"
+        },
+        "tour": {
+          "type": "string",
+          "label": "Tour",
+          "description": "Which circuit to follow. Challenger and ITF are the ones no other tennis app in this repo can reach.",
+          "default": "TOUR_OPTIONS[0].value"
+        },
+        "singles_only": {
+          "type": "boolean",
+          "label": "Singles only",
+          "description": "Hide doubles. Also hides Davis Cup and BJK Cup rubbers, whose draw the API reports as unknown rather than guessing.",
+          "default": true
+        }
+      }
+    },
+    {
       "name": "nrlscores",
       "configSchema": {
         "speed": {
