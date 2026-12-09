@@ -5,6 +5,7 @@ financialtimes
 abcnews
 foxnews
 
+pgatour
 atptennis
 livetennis
 nrlscores
