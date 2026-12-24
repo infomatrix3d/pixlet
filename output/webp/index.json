@@ -325,12 +325,6 @@
   ],
   "nfldivstandings": [
     {
-      "name": "default",
-      "file": "output/webp/nfldivstandings/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
       "name": "default_2x",
       "file": "output/webp/nfldivstandings/default_2x.webp",
       "config": {},
