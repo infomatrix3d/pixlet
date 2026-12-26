@@ -295,20 +295,7 @@
       "is_2x": true
     }
   ],
-  "f1results": [
-    {
-      "name": "default",
-      "file": "output/webp/f1results/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/f1results/default_2x.webp",
-      "config": {},
-      "is_2x": true
-    }
-  ],
+  "f1results": [],
   "mlbdivstandings": [
     {
       "name": "default",
