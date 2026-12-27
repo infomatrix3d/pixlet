@@ -233,20 +233,7 @@
       "is_2x": true
     }
   ],
-  "formula1": [
-    {
-      "name": "default",
-      "file": "output/webp/formula1/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/formula1/default_2x.webp",
-      "config": {},
-      "is_2x": true
-    }
-  ],
+  "formula1": [],
   "nextufc": [
     {
       "name": "default",
@@ -290,12 +277,6 @@
     }
   ],
   "f1results": [
-    {
-      "name": "default",
-      "file": "output/webp/f1results/default.webp",
-      "config": {},
-      "is_2x": false
-    },
     {
       "name": "default_2x",
       "file": "output/webp/f1results/default_2x.webp",
@@ -371,17 +352,6 @@
       "file": "output/webp/weather/default_2x.webp",
       "config": {},
       "is_2x": true
-    },
-    {
-      "name": "toronto_metric",
-      "file": "output/webp/weather/toronto_metric.webp",
-      "config": {
-        "location": "{\"lat\":\"43.6532\",\"lng\":\"-79.3832\",\"locality\":\"Toronto\",\"timezone\":\"America/Toronto\"}",
-        "units": "metric",
-        "showthreeday": false,
-        "api_v2": "$WEATHER_API_KEY"
-      },
-      "is_2x": false
     },
     {
       "name": "toronto_metric_2x",
