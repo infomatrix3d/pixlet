@@ -395,16 +395,7 @@
       "is_2x": true
     }
   ],
-  "prayer_times": [
-    {
-      "name": "toronto_2x",
-      "file": "output/webp/prayer_times/toronto_2x.webp",
-      "config": {
-        "location": "{\"lat\":\"43.6532\",\"lng\":\"-79.3832\",\"locality\":\"Toronto\",\"timezone\":\"America/Toronto\"}"
-      },
-      "is_2x": true
-    }
-  ],
+  "prayer_times": [],
   "daynightmap": [
     {
       "name": "default",
