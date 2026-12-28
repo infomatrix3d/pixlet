@@ -395,7 +395,16 @@
       "is_2x": true
     }
   ],
-  "prayer_times": [],
+  "prayer_times": [
+    {
+      "name": "newyork",
+      "file": "output/webp/prayer_times/newyork.webp",
+      "config": {
+        "location": "{\"lat\":\"40.7128\",\"lng\":\"-74.0060\",\"locality\":\"New York\",\"timezone\":\"America/New_York\"}"
+      },
+      "is_2x": false
+    }
+  ],
   "daynightmap": [
     {
       "name": "default",
