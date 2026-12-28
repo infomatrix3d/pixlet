@@ -239,12 +239,6 @@
       "file": "output/webp/formula1/default.webp",
       "config": {},
       "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/formula1/default_2x.webp",
-      "config": {},
-      "is_2x": true
     }
   ],
   "nextufc": [
@@ -290,12 +284,6 @@
     }
   ],
   "f1results": [
-    {
-      "name": "default",
-      "file": "output/webp/f1results/default.webp",
-      "config": {},
-      "is_2x": false
-    },
     {
       "name": "default_2x",
       "file": "output/webp/f1results/default_2x.webp",
@@ -395,7 +383,14 @@
       "is_2x": true
     }
   ],
-  "prayer_times": [],
+  "prayer_times": [
+    {
+      "name": "default",
+      "file": "output/webp/prayer_times/default.webp",
+      "config": {},
+      "is_2x": false
+    }
+  ],
   "daynightmap": [
     {
       "name": "default",
