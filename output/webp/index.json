@@ -141,12 +141,6 @@
   ],
   "aflscores": [
     {
-      "name": "default",
-      "file": "output/webp/aflscores/default.webp",
-      "config": {},
-      "is_2x": false
-    },
-    {
       "name": "default_2x",
       "file": "output/webp/aflscores/default_2x.webp",
       "config": {},
