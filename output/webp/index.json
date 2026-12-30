@@ -89,12 +89,6 @@
       "file": "output/webp/pgatour/default.webp",
       "config": {},
       "is_2x": false
-    },
-    {
-      "name": "default_2x",
-      "file": "output/webp/pgatour/default_2x.webp",
-      "config": {},
-      "is_2x": true
     }
   ],
   "atptennis": [
